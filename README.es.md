@@ -135,6 +135,13 @@ La licencia **no cubre**:
 - el arte: el logo, Pixie, Danyok, los fondos y el diseño de FurrOS están bajo **[CC BY-NC-SA 4.0](LICENSE-ART.md)**. El arte de Lapa, Velvet y Mimi y los fondos animados son de sus autores;
 - los paquetes de Arch Linux y otros programas de la imagen — cada uno tiene su propia licencia. Arch Linux es una marca de sus propietarios.
 
+## Componentes de arranque de terceros
+
+- **[Limine](https://github.com/limine-bootloader/limine)** — el gestor de arranque que FurrOS instala en equipos sin UEFI (BIOS heredado). Copyright © mintsuki y los colaboradores de Limine, licencia **BSD-2-Clause**. Este repositorio no contiene código ni binarios de Limine: se instala como el paquete `limine` de Arch Linux junto con su licencia (`/usr/share/licenses/limine/`); FurrOS solo añade la configuración del menú y un fondo con sus colores.
+- **[EfiFs](https://github.com/pbatard/efifs)** — controladores de sistemas de archivos UEFI con los que FurrBoot lee Btrfs. Copyright © Pete Batard y colaboradores (basado en GRUB), licencia **GPL-3.0**, texto en [`bootloader/furros/efifs-LICENSE`](bootloader/furros/efifs-LICENSE).
+
+¡Gracias a sus autores!
+
 ## Arte y derechos
 
 FurrOS es un proyecto de fans sin fines comerciales. **Lapa** (una dálmata) y los demás personajes, así como el arte

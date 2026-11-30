@@ -134,6 +134,13 @@
 - графику: логотип, Пикси, Данёк, обои и оформление FurrOS распространяются по **[CC BY-NC-SA 4.0](LICENSE-ART.md)**. Арт Лапы, Велвет, Мими и анимированные обои принадлежат их авторам;
 - пакеты Arch Linux и другие программы в образе — у каждого своя лицензия. Arch Linux — товарный знак его владельцев.
 
+## Сторонние компоненты загрузки
+
+- **[Limine](https://github.com/limine-bootloader/limine)** — загрузчик, который FurrOS ставит на компьютеры без UEFI (Legacy BIOS). Copyright © mintsuki и участники проекта Limine, лицензия **BSD-2-Clause**. Кода и бинарников Limine в этом репозитории нет: он ставится пакетом `limine` из Arch Linux вместе со своей лицензией (`/usr/share/licenses/limine/`), а FurrOS добавляет только конфиг меню и обои в своих цветах.
+- **[EfiFs](https://github.com/pbatard/efifs)** — драйверы файловых систем для UEFI, через которые FurrBoot читает Btrfs. Copyright © Pete Batard и участники проекта (на основе GRUB), лицензия **GPL-3.0**, текст — [`bootloader/furros/efifs-LICENSE`](bootloader/furros/efifs-LICENSE).
+
+Спасибо их авторам!
+
 ## Арт и права
 
 FurrOS — некоммерческий фанатский проект. **Лапа** (далматинка) и другие персонажи, а также арт
