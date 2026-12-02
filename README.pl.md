@@ -12,9 +12,9 @@ Tymczasowo wycofaliśmy obraz FurrOS (ISO) z publicznego dostępu. Projekt nie j
 
 ### Dlaczego
 
-- **Jądro.** Jądro `linux-furros` to jądro [CachyOS](https://github.com/CachyOS/linux-cachyos) przebudowane dla FurrOS. Nazywaliśmy je „własnym”, nie podawaliśmy CachyOS i nie publikowaliśmy źródeł. To nasz błąd — dziękujemy subskrybentowi, który powiedział o tym wprost.
+- **Jądro.** Jądro `linux-furros` to jądro [CachyOS](https://github.com/CachyOS/linux-cachyos) przebudowane dla FurrOS. Nazywaliśmy je „własnym”, nie podawaliśmy CachyOS i nie publikowaliśmy źródeł.
 - **Licencje.** Sprawdzamy wszystko, co sami rozpowszechniamy: jądro i inne pakiety na GPL (z pełnymi źródłami dla wszystkich wydanych bet), czcionki, grafiki i tapety.
-- **Błędy.** Kończymy gotowe poprawki: czarny ekran na NVIDIA, instalacja zawieszona na 10%, wolny system live.
+- **Błędy.** Kończymy gotowe poprawki: czarny ekran na NVIDIA, instalacja zawieszona na 10%, wolny system live itd.
 
 > Już zainstalowany FurrOS działa jak wcześniej, aktualizacje nadal przychodzą przez `furros-update`.
 > Obrazu nie można teraz pobrać — prosimy, nie rozpowszechniajcie starych obrazów bet 1–4.
