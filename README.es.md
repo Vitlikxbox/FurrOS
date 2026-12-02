@@ -12,9 +12,9 @@ Hemos retirado temporalmente la imagen de FurrOS (ISO) del acceso público. El p
 
 ### Por qué
 
-- **El kernel.** El kernel `linux-furros` es el kernel de [CachyOS](https://github.com/CachyOS/linux-cachyos) recompilado para FurrOS. Lo llamábamos «nuestro», no mencionábamos a CachyOS y no publicábamos el código fuente. Fue un error nuestro — gracias al suscriptor que lo dijo claramente.
+- **El kernel.** El kernel `linux-furros` es el kernel de [CachyOS](https://github.com/CachyOS/linux-cachyos) recompilado para FurrOS. Lo llamábamos «nuestro», no mencionábamos a CachyOS y no publicábamos el código fuente.
 - **Licencias.** Revisamos todo lo que distribuimos: el kernel y otros paquetes GPL (con el código fuente completo de todas las betas publicadas), fuentes tipográficas, arte y fondos.
-- **Errores.** Terminamos correcciones ya hechas: pantalla negra en NVIDIA, la instalación atascada en el 10%, un sistema live lento.
+- **Errores.** Terminamos correcciones ya hechas: pantalla negra en NVIDIA, la instalación atascada en el 10%, un sistema live lento, etc.
 
 > FurrOS ya instalado sigue funcionando como antes, las actualizaciones siguen llegando con `furros-update`.
 > La imagen no se puede descargar ahora — por favor, no compartáis las imágenes antiguas de las betas 1–4.
